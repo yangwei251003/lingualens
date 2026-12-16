@@ -33,6 +33,7 @@ git clone https://github.com/yangwei251003/lingualens.git
 cd lingualens
 npm ci --ignore-scripts
 npm test
+npm run test:native  # 仅用本地样例验证字幕读取、空字幕、分 P 切换和加载错误
 npm run build
 ```
 

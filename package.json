@@ -9,7 +9,7 @@
     "test:browser": "node tests/browser.mjs",
     "test:audio": "node tests/audio-browser.mjs",
     "test:learning": "node tests/learning-browser.mjs",
-    "test:native": "node tests/native-captions.mjs"
+    "test:native": "node --test tests/public-cc.test.mjs tests/bili-race.test.mjs tests/core.test.mjs"
   },
   "devDependencies": {
     "playwright": "1.58.2"
